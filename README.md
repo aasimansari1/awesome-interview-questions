@@ -658,7 +658,8 @@ Please read the [contribution guidelines](contributing.md) or [creating a list g
 * [Top 100 Data science interview questions](https://www.datacamp.com/community/news/top-100-data-science-interview-questions-cc3lts7gj5j)
 * [Data Science Interview Questions](https://hackr.io/blog/data-science-interview-questions)
 * [160+ Data Science Interview Questions](https://hackernoon.com/160-data-science-interview-questions-415s3y2a)
-* [Top Data Science Interview Questions](https://www.interviewbit.com/data-science-interview-questions/) 
+* [Top Data Science Interview Questions](https://www.interviewbit.com/data-science-interview-questions/)
+* [ML/AI Interview Prep — 500+ Q&A with Code](https://github.com/aasimansari1/ml-interview-prep) — Covers ML fundamentals, deep learning, NLP, computer vision, PyTorch, scikit-learn pipelines, and ML system design with runnable code snippets
 
 ### License
 
